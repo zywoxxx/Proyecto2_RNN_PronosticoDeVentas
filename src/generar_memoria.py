@@ -32,6 +32,7 @@ DIR_CACHE = DIR_RES / "cache"
 
 IMG_DOCKER = "zywxx/proyecto2-rnn"
 URL_DOCKER = "https://hub.docker.com/r/zywxx/proyecto2-rnn"
+URL_GITHUB = "https://github.com/zywoxxx/Proyecto2_RNN_PronosticoDeVentas"
 PROFESOR = "Dr. Gabriel Rodríguez Vásquez"
 EQUIPO = [
     "William Tehuatle Sosa",
@@ -346,10 +347,13 @@ def main():
             "necesidad de instalar Python ni las librerías.",
             DIR_CAP / "terminal_docker.png", ancho=150)
 
-    # ---------------- 2.4 RUTAS DE CÓDIGO E IMÁGENES DOCKER ----------------
+    # ---------------- 2.4 RUTAS DE CÓDIGO GITHUB E IMÁGENES DOCKER --------
     pdf.add_page()
-    seccion(pdf, "2.4 Rutas de Código e Imágenes Docker")
-    subtitulo(pdf, "Rutas de Código")
+    seccion(pdf, "2.4 Rutas de Código GitHub e Imágenes Docker")
+    subtitulo(pdf, "Rutas de Código en GitHub")
+    parrafo(pdf, "Repositorio principal:")
+    codigo(pdf, URL_GITHUB)
+    subtitulo(pdf, "Rutas relevantes")
     vinetas(pdf, [
         "src/app.py — interfaz web de predicciones (Streamlit).",
         "src/nucleo.py — lógica de entrenamiento y evaluación reutilizable.",

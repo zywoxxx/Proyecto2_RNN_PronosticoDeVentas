@@ -123,4 +123,15 @@ docker build -t zywxx/proyecto2-rnn .
 4. Se evalúa sobre el último año (datos nunca vistos) con MAE, RMSE y MAPE.
 5. Se pronostica el día siguiente al último dato disponible.
 
-Explicación completa en **`ProyectoRNN_Explicacion.pdf`**.
+Explicación **sencilla y sin tecnicismos** en **`COMO_SE_ENTRENO_EL_MODELO.md`**.
+Explicación técnica completa en **`ProyectoRNN_Explicacion.pdf`**.
+
+## Entrenar con otros datos de internet
+
+`src/entrenar_externo.py` descarga un dataset público real (temperaturas mínimas
+diarias de Melbourne) y entrena el mismo modelo LSTM sobre él, como demostración de
+que la técnica generaliza a cualquier serie de tiempo diaria:
+
+```powershell
+.venv\Scripts\python.exe src\entrenar_externo.py
+```
