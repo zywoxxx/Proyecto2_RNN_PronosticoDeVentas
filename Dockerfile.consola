@@ -1,0 +1,25 @@
+# Proyecto RNN - Versión de CONSOLA (incluye TensorFlow)
+# Imagen lista para predecir el día siguiente por terminal y reentrenar.
+# Construir:  docker build -f Dockerfile.consola -t zywxx/proyecto2-rnn:consola .
+FROM python:3.12-slim
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONUTF8=1 \
+    TF_CPP_MIN_LOG_LEVEL=2 \
+    TF_ENABLE_ONEDNN_OPTS=0 \
+    RNN_DATA=/app/data/train.csv
+
+WORKDIR /app
+
+# 1) Instalar dependencias (capa cacheable)
+COPY requirements-docker.txt .
+RUN pip install --no-cache-dir -r requirements-docker.txt
+
+# 2) Copiar el código, el modelo ya entrenado y los datos
+COPY src/ ./src/
+COPY modelo/ ./modelo/
+COPY data/ ./data/
+
+# Por defecto: predecir las ventas del día siguiente.
+# Para reentrenar:  docker run --rm <imagen> python src/entrenar.py
+CMD ["python", "src/predecir.py"]

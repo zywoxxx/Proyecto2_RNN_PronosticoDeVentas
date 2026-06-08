@@ -374,8 +374,9 @@ def main():
     subtitulo(pdf, "Comandos de Despliegue")
     parrafo(pdf, "Interfaz web (local):")
     codigo(pdf, "streamlit run src/app.py")
-    parrafo(pdf, "Descargar y ejecutar el pronóstico con Docker:")
-    codigo(pdf, f"docker run --rm {IMG_DOCKER}")
+    parrafo(pdf, "Descargar y ejecutar la interfaz web con Docker "
+                 "(luego abrir http://localhost:8501):")
+    codigo(pdf, f"docker run --rm -p 8501:8501 {IMG_DOCKER}")
     parrafo(pdf, "Construir la imagen localmente:")
     codigo(pdf, f"docker build -t {IMG_DOCKER} .")
 

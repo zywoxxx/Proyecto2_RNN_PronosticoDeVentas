@@ -100,19 +100,26 @@ uv pip install --python .venv\Scripts\python.exe -r requirements.txt
 
 ## Docker
 
-La imagen está publicada en Docker Hub: **`zywxx/proyecto2-rnn`**
-(https://hub.docker.com/r/zywxx/proyecto2-rnn).
+La imagen de la **interfaz web** está publicada en Docker Hub:
+**`zywxx/proyecto2-rnn`** (https://hub.docker.com/r/zywxx/proyecto2-rnn).
+Es ligera (~880 MB, sin TensorFlow) porque la web solo lee los resultados ya
+pre-entrenados.
 
 ```powershell
-# Descargar y ejecutar (predice el día siguiente)
-docker run --rm zywxx/proyecto2-rnn
-
-# Reentrenar dentro del contenedor
-docker run --rm zywxx/proyecto2-rnn python src/entrenar.py
+# Descargar y ejecutar la interfaz web; luego abre http://localhost:8501
+docker run --rm -p 8501:8501 zywxx/proyecto2-rnn
 
 # Construir la imagen localmente
 docker build -t zywxx/proyecto2-rnn .
 ```
+
+> Versión de **consola** (incluye TensorFlow, para predecir/reentrenar por
+> terminal): se construye con `Dockerfile.consola`:
+> ```powershell
+> docker build -f Dockerfile.consola -t zywxx/proyecto2-rnn:consola .
+> docker run --rm zywxx/proyecto2-rnn:consola              # predice el día siguiente
+> docker run --rm zywxx/proyecto2-rnn:consola python src/entrenar.py
+> ```
 
 ## Cómo funciona (resumen)
 

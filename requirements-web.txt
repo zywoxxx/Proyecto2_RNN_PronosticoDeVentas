@@ -1,0 +1,7 @@
+# Dependencias del contenedor de la INTERFAZ WEB.
+# La app solo lee resultados pre-calculados (cache), por eso NO necesita
+# TensorFlow: la imagen queda mucho más ligera.
+streamlit==1.58.0
+plotly==6.7.0
+pandas==3.0.3
+numpy==2.4.6

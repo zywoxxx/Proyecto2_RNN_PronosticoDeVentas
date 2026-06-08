@@ -2,12 +2,18 @@
 .venv/
 **/__pycache__/
 *.pyc
-capturas/
-resultados/
-memoria_assets/
-*.pdf
-*.bat
 .git/
 .gitignore
-README.md
+capturas/
+memoria_assets/
+modelo/
+# De resultados solo necesitamos el cache (lo demás fuera)
+resultados/*.png
+resultados/*.json
+resultados/externo/
+*.pdf
+*.bat
+*.md
 requirements.txt
+requirements-docker.txt
+Dockerfile.consola
