@@ -1,0 +1,20 @@
+{
+  "tienda": 1,
+  "producto": 1,
+  "ventana_dias": 30,
+  "dias_test": 365,
+  "n_features": 5,
+  "n_calendario": 4,
+  "epocas_config": 80,
+  "epocas_realizadas": 49,
+  "total_parametros": 31217,
+  "metricas_test": {
+    "MAE": 4.077,
+    "RMSE": 5.14,
+    "MAPE_%": 19.7
+  },
+  "fecha_ultimo_dato": "2017-12-31",
+  "fecha_pronostico": "2018-01-01",
+  "pronostico_unidades": 11.35,
+  "venta_promedio_historica": 19.97
+}

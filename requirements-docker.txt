@@ -1,0 +1,6 @@
+# Dependencias para el contenedor (versión CPU, más ligera).
+tensorflow-cpu==2.21.0
+pandas==3.0.3
+scikit-learn==1.8.0
+joblib
+matplotlib

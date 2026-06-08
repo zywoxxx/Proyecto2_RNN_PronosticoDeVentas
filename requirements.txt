@@ -1,0 +1,12 @@
+tensorflow==2.21.0
+keras==3.14.1
+scikit-learn==1.8.0
+pandas==3.0.3
+numpy==2.4.6
+matplotlib
+joblib
+fpdf2==2.8.7
+streamlit==1.58.0
+plotly==6.7.0
+# Solo para generar capturas de la web (opcional):
+# playwright  (luego:  python -m playwright install chromium)

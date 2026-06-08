@@ -1,0 +1,70 @@
+[
+  {
+    "archivo": "estructura_proyecto.png",
+    "titulo": "Estructura de carpetas del proyecto"
+  },
+  {
+    "archivo": "terminal_prediccion.png",
+    "titulo": "Ejecución de la predicción del día siguiente"
+  },
+  {
+    "archivo": "terminal_entrenamiento_01.png",
+    "titulo": "Ejecución del entrenamiento del modelo"
+  },
+  {
+    "archivo": "terminal_entrenamiento_02.png",
+    "titulo": "Ejecución del entrenamiento del modelo"
+  },
+  {
+    "archivo": "terminal_entrenamiento_03.png",
+    "titulo": "Ejecución del entrenamiento del modelo"
+  },
+  {
+    "archivo": "terminal_entrenamiento_04.png",
+    "titulo": "Ejecución del entrenamiento del modelo"
+  },
+  {
+    "archivo": "codigo_entrenar_01.png",
+    "titulo": "Código: src/entrenar.py (modelo y entrenamiento)"
+  },
+  {
+    "archivo": "codigo_entrenar_02.png",
+    "titulo": "Código: src/entrenar.py (modelo y entrenamiento)"
+  },
+  {
+    "archivo": "codigo_entrenar_03.png",
+    "titulo": "Código: src/entrenar.py (modelo y entrenamiento)"
+  },
+  {
+    "archivo": "codigo_entrenar_04.png",
+    "titulo": "Código: src/entrenar.py (modelo y entrenamiento)"
+  },
+  {
+    "archivo": "codigo_entrenar_05.png",
+    "titulo": "Código: src/entrenar.py (modelo y entrenamiento)"
+  },
+  {
+    "archivo": "codigo_entrenar_06.png",
+    "titulo": "Código: src/entrenar.py (modelo y entrenamiento)"
+  },
+  {
+    "archivo": "codigo_entrenar_07.png",
+    "titulo": "Código: src/entrenar.py (modelo y entrenamiento)"
+  },
+  {
+    "archivo": "codigo_datos_01.png",
+    "titulo": "Código: src/datos.py (preparación de datos)"
+  },
+  {
+    "archivo": "codigo_datos_02.png",
+    "titulo": "Código: src/datos.py (preparación de datos)"
+  },
+  {
+    "archivo": "codigo_datos_03.png",
+    "titulo": "Código: src/datos.py (preparación de datos)"
+  },
+  {
+    "archivo": "codigo_datos_04.png",
+    "titulo": "Código: src/datos.py (preparación de datos)"
+  }
+]

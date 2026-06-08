@@ -1,0 +1,11 @@
+{
+  "tienda": 1,
+  "producto": 1,
+  "ventana_dias": 30,
+  "dias_test": 365,
+  "n_features": 5,
+  "n_calendario": 4,
+  "epocas_config": 80,
+  "epocas_realizadas": 49,
+  "total_parametros": 31217
+}

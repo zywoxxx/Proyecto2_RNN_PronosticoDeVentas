@@ -1,0 +1,13 @@
+# No copiar al contexto de build (mantiene la imagen pequeña)
+.venv/
+**/__pycache__/
+*.pyc
+capturas/
+resultados/
+memoria_assets/
+*.pdf
+*.bat
+.git/
+.gitignore
+README.md
+requirements.txt
